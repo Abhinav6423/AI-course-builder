@@ -1,0 +1,51 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+lerna-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+logs/*.log
+
+# Build outputs
+dist/
+build/
+.cache/
+.temp/
+
+# Next.js / Vite / CRA
+.next/
+out/
+.vite/
+.vite/deps/
+.vite/cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.swp
+*.swm
+
+# OpenRouter / API keys backup (just in case)
+config.json
+secrets.json
